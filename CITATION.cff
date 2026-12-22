@@ -4,11 +4,12 @@ title: "ThermoBench-Consist: Diagnostics for Thermodynamic Consistency of ML EOS
 authors:
   - family-names: "Gupta"
     given-names: "Aryan"
-version: "0.1.0"
-date-released: "2025-09-26"
+    orcid: "https://orcid.org/0009-0001-8179-5145"
+version: "1.0"
+date-released: "2025-10-12"
 license: "MIT"
-doi: ""
-repository-code: "https://github.com/yourname/thermobench-consist"
+doi: "10.5281/zenodo.17330441"
+repository-code: "https://github.com/guptaaryanr/ThermoBench-Consist"
 keywords:
   - thermodynamics
   - machine learning

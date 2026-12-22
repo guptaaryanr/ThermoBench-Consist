@@ -6,6 +6,8 @@
 
 > **Positioning.** This is a small **diagnostics/benchmark**. It complements libraries like **CoolProp** and research code (e.g., Clapeyron.jl) and ML-EOS work. It is **not** an EOS or property library itself.
 
+[Preprint DOI](https://doi.org/10.5281/zenodo.17489426) · [Software DOI (v1.0)](https://doi.org/10.5281/zenodo.17330441) · [GitHub release](https://github.com/guptaaryanr/ThermoBench-Consist/releases/tag/v1.0)
+
 ## What’s new in v1.0
 - **C4 (CFD-relevant):** speed of sound sanity vs CoolProp baseline.
 - **Guardrails:** near-spinodal flagging; optional `--critical_guard` to avoid a T band around $T_c$.
